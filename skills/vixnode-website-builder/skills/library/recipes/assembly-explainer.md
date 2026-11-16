@@ -16,7 +16,7 @@ color_style: guide-style-13
 
 Use for a verified manufacturing, material or product-layer story where separation clarifies how components relate. Read [immersive implementation](../modules/immersive-3d.md), [scene contract](../modules/scene-contract.md), [asset/performance](../modules/asset-performance.md) and [integration](../modules/immersive-integration.md). Keep the actual industry/need requirements, not an assumed manufacturing claim.
 
-## Implemented Procedural Assembly
+## Proposed Procedural Assembly
 
 - Variant `exploded`: five cylinder layers, radius 1.2, height 0.32, initial centers Y=(index-2)*0.36.
 - At normalized progress p, centers become Y=(index-2)*(0.36+p*0.65). Returning to zero restores exact initial spacing; no irreversible timeline state.
@@ -32,7 +32,7 @@ Use industrial-precision composition: 1200px content maximum, 4:8 overview, numb
 
 ## Palette
 
-Default coordinated light palette follows [Industrial Proof](industrial-proof.md): Style-8 background `#FFFFFF`, text/primary/focus `#2F4F4F`, secondary `#B0C4DE`, accent/border `#696969`, plus recipe-added surface `#F5F7FA`, muted `#555555`, on-primary `#FFFFFF`. Area groups: background 60%, surface 25%, structure 10%, accent 5%. Apply HTML and scene color overrides together and verify material contrast; the executable dark demo is a separate technical illustration.
+Default coordinated light palette follows [Industrial Proof](industrial-proof.md): Style-8 background `#FFFFFF`, text/primary/focus `#2F4F4F`, secondary `#B0C4DE`, accent/border `#696969`, plus recipe-added surface `#F5F7FA`, muted `#555555`, on-primary `#FFFFFF`. Area groups: background 60%, surface 25%, structure 10%, accent 5%. Apply HTML and scene color overrides together and verify material contrast; the recipe is a design specification without a bundled executable demo.
 
 ## Interaction and Error States
 
@@ -40,4 +40,4 @@ Normal scroll and direct stage links set the same normalized target. Geometry an
 
 ## Acceptance
 
-Run `scene=exploded`: inspect whole/separated/end states, reverse progress and verify the original part positions return. Test mobile/reduced-motion diagrams, failed engine, keyboard stage access, remount disposal and actual translated technical labels. For a real assembly, independently verify part naming/order/transforms with source evidence and inspect the authored adapter; do not label the mechanical explanation verified based on the procedural test alone.
+After implementing the proposed `exploded` scene, inspect whole/separated/end states, reverse progress and verify the original part positions return. Test mobile/reduced-motion diagrams, failed engine, keyboard stage access, remount disposal and actual translated technical labels. For a real assembly, independently verify part naming/order/transforms with source evidence and inspect the authored adapter; do not label the mechanical explanation verified based on the procedural test alone.

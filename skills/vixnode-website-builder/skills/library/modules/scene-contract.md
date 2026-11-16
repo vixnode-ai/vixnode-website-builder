@@ -2,7 +2,7 @@
 
 ## Specify Before Coding
 
-Record the industry's real subject, visitor task and why spatial presentation helps. Read [spatial-composition.md](spatial-composition.md), then select line/plane composition, a threshold journey, product angles or assembly explanation. Start with a whole-page composition map: text, evidence, spatial vocabulary, color, negative space and chapter rhythm. Keep action/contact/program information available outside the scene. No real product geometry or process claims may be inferred from the procedural starter.
+Record the industry's real subject, visitor task and why spatial presentation helps. Read [spatial-composition.md](spatial-composition.md), then select line/plane composition, a threshold journey, product angles or assembly explanation. Start with a whole-page composition map: text, evidence, spatial vocabulary, color, negative space and chapter rhythm. Keep action/contact/program information available outside the scene. No real product geometry or process claims may be inferred from a procedural illustration.
 
 Define semantic HTML chapters with unique IDs, headings, actual localized copy, chapter links and a static poster. A chapter needs enough natural height for its content; never fix the text panel height to force a cinematic layout. Use locale typography and approved headline segments from the base library.
 
@@ -30,7 +30,7 @@ const controller = mountImmersive(root, {
 controller.destroy();
 ```
 
-Keys cover 0 through 1 with strictly increasing finite `at` values and finite 3D vectors. Position and target cannot coincide. The starter validates endpoints; an author must also inspect the path between keys for target crossings, clipping and excessive camera travel. Units are scene units, unrelated to physical measurements unless authored that way.
+Keys cover 0 through 1 with strictly increasing finite `at` values and finite 3D vectors. Position and target cannot coincide. The implementation must validate endpoints; an author must also inspect the path between keys for target crossings, clipping and excessive camera travel. Units are scene units, unrelated to physical measurements unless authored that way.
 
 Camera: perspective FOV 45 degrees, near 0.1, far 70. Resize updates aspect and backing buffer dimensions. Initial frame uses actual scroll position, including a deep-linked chapter. Each segment uses smoothstep position/target interpolation; the demand loop approaches target progress using elapsed time, not frame count. Large chapter jumps preserve normal anchors and do not block the reading path while the view settles.
 
@@ -63,4 +63,4 @@ Pass translated labels for each site locale. CSS provides only initial script-se
 
 ## Extensions
 
-Hotspots must have equivalent semantic buttons/links with meaningful labels and focus behavior; optional raycasting may activate the same action, never create a canvas-only affordance. Real exploded models need named part IDs, initial/final transforms and a verified mechanical story. Background audio is off by default and only starts through an explicit user action. Shader/postprocessing additions require measured budgets and the same fallback path; they are not implemented by the starter.
+Hotspots must have equivalent semantic buttons/links with meaningful labels and focus behavior; optional raycasting may activate the same action, never create a canvas-only affordance. Real exploded models need named part IDs, initial/final transforms and a verified mechanical story. Background audio is off by default and only starts through an explicit user action. Shader/postprocessing additions require measured budgets and the same fallback path; they require implementation and verification in the target project.

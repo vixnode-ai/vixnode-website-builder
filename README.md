@@ -1,6 +1,6 @@
 # VIXNODE Website Builder
 
-Version **3.5.0**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
+Version **3.5.1**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
 
 ## Capabilities
 
@@ -10,7 +10,7 @@ Version **3.5.0**. Plan, design, preview and publish VIXNODE websites from a pla
 - Compose website directions from industry, user-need, visual-style, experience and locale modules.
 - Start from 14 reusable recipes and a bundled snapshot of 62 platform palettes.
 - Coordinate typography, complete heading phrases, spacing and line height for Traditional Chinese, Japanese, Korean and English.
-- Design immersive compositions using lines, geometry, layers, negative space and coordinated page motion, with optional 3D objects and WebGL assets.
+- Design immersive compositions using lines, geometry, layers, negative space and coordinated page motion, with specifications for optional 3D objects and WebGL implementation in the target project.
 - Test and configure API data sources belonging to one VIXNODE project, review actual JSON and field structure, and confirm readable field Display Names before saving.
 
 ## Components
@@ -19,10 +19,10 @@ Version **3.5.0**. Plan, design, preview and publish VIXNODE websites from a pla
 | --- | --- |
 | Skill `vixnode-website-builder` | Website workflow and progressively loaded design resources |
 | MCP server `vixnode-mcp-server` | Remote VIXNODE tools at `https://www.vixnode.com/mcp` |
-| `skills/vixnode-website-builder/skills/library/` | Shared modules, composition guidance, 14 recipes and immersive implementation assets |
+| `skills/vixnode-website-builder/skills/library/` | Shared modules, composition guidance, 14 recipes and immersive implementation specifications |
 | `skills/vixnode-website-builder/skills/themes.json` | Bundled palette snapshot; request live palettes when needed |
 
-The Skill includes 42 resources. Begin at its [SKILL.md](skills/vixnode-website-builder/SKILL.md), then load only the references relevant to the task. File paths and MCP resource URIs are not public asset URLs for generated webpages.
+The Skill includes 36 resources. Begin at its [SKILL.md](skills/vixnode-website-builder/SKILL.md), then load only the references relevant to the task. File paths and MCP resource URIs are not public asset URLs for generated webpages.
 
 ## Installation
 

@@ -38,6 +38,6 @@ Resolve full typography through [locale profiles](../modules/locale-profiles.md)
 
 Chapter anchors synchronize navigation/progress/camera; direct linking works at initial load. Text mode aborts optional loading and releases the canvas. Reduced motion uses static content without fetching the engine; compact view starts static. Failed import, timeout, WebGL failure or lost context retains poster and all chapter links; retry is explicit. Essential action access does not depend on finishing the journey.
 
-## Executable Starting Point and Acceptance
+## Implementation and Acceptance
 
-Use [immersive-demo.html](../assets/immersive-demo.html) with `scene=journey` for a local complete-document preview, then adapt its page structure and dependency delivery to the real host contract. Run the shared math/scene/browser checks and inspect actual chapter screenshots. Confirm each requested locale at narrow widths and enlarged text. Starter behavior and arbitrary generated content have separate verification status. This recipe is `spec-ready`, not visually verified for a customer site.
+Implement this scene in the target website project using the shared scene, performance and integration requirements. No executable demo is bundled. Inspect actual chapter screenshots, each requested locale, narrow widths and enlarged text. This recipe remains `spec-ready` until the generated site is inspected.

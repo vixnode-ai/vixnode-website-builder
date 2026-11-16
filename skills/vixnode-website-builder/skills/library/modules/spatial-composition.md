@@ -49,7 +49,7 @@ One recognizable gesture can recur while composition changes. A sparse opening, 
 
 ## Implemented Reference Composition
 
-Use [Spatial Weave](../recipes/spatial-weave.md) for an executable non-object starting point. Its `weave` scene contains continuous ribbons, line frames and low-opacity depth planes, without a central hero object or particle field. Its HTML changes from a left-aligned opening to a right-aligned development and a centered resolution. The scene spans the whole viewport while controlled text surfaces protect reading.
+Use [Spatial Weave](../recipes/spatial-weave.md) for a non-object design specification. The proposed `weave` scene contains continuous ribbons, line frames and low-opacity depth planes, without a central hero object or particle field. Its proposed HTML composition changes from a left-aligned opening to a right-aligned development and a centered resolution. The scene spans the whole viewport while controlled text surfaces protect reading.
 
 The alternate [Spatial Passage](../recipes/spatial-passage.md) is a threshold/portal study; [Object Study](../recipes/object-study.md) and [Assembly Explainer](../recipes/assembly-explainer.md) remain specialized choices. Do not infer that every industry should receive the weave, portal or dark demo theme.
 

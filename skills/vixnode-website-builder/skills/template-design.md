@@ -16,7 +16,7 @@ Create an actionable design specification an AI builder can follow without this 
 - When creating or changing text layouts, read [typography.md](typography.md). It is required for a new design and for adding a language.
 - For a new document, fill [template.md](template.md); keep one integrated file unless the user requests split documents. It is an output scaffold, not a finished example.
 - For a new website direction or reusable template, read [the module and recipe index](library/index.md), then its composition contract and only the matching recipe/module sections. Existing recipes are starting specifications, not a reason to override the user's industry, goal, style or locales.
-- For actual immersive 3D implementation, camera movement, WebGL, product models or assembly animation, read [the immersive implementation module](library/modules/immersive-3d.md). It supplies executable assets and integration/verification contracts; a description of movement alone does not complete a build request.
+- For actual immersive 3D implementation, camera movement, WebGL, product models or assembly animation, read [the immersive implementation module](library/modules/immersive-3d.md). It supplies design specifications and integration/verification requirements; a description of movement alone does not complete a build request.
 
 ## Workflow
 

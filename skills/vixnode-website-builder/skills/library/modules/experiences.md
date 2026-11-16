@@ -30,7 +30,7 @@ No information is hover-only. Mobile uses stacked index entries; touch and keybo
 
 Purpose: support a story whose spatial metaphor actually explains the subject. Use named chapters and progress in a normal scroll container; optionally map progress to scene position. `chapter-n -> transition -> chapter-next`; a direct chapter link skips intermediate animation and updates text/progress together. Initial camera movement should be restrained; chapter transitions start around 400ms and never block access to controls.
 
-For executable Three.js implementation, read [immersive-3d.md](immersive-3d.md) and its scene/asset/integration contracts. The supplied runtime is demand-driven and retains semantic HTML; host support must still be verified.
+For executable Three.js implementation, read [immersive-3d.md](immersive-3d.md) and its scene/asset/integration contracts. Implement demand-driven rendering with semantic HTML in the target project; this package includes no runtime and host support must be verified.
 
 Provide an always-reachable text/low-motion view and chapter navigation. On touch or lower-performance devices, use static chapter art and normal flow rather than forcing 3D. Reduced motion and rendering failure use the same complete reading path. Keep essential text in semantic HTML, outside the canvas. No autoplay audio or mandatory camera gestures. Scene-rendering capabilities must be verified in the target builder before committing to them.
 

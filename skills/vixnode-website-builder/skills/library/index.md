@@ -38,18 +38,18 @@ All links resolve relative to the resource URI. For example, this index is `skil
 | [Learning Pathways](recipes/learning-pathways.md) | Courses, outcomes and enrollment | education-schools / registration / playful-learning / knowledge-reading |
 | [Public Impact](recipes/public-impact.md) | Nonprofit mission, evidence and participation | nonprofit-charity / campaign / tactile-editorial / brand-story |
 
-## Executable 3D Technical Recipes
+## 3D Technical Specifications
 
 These overlay the relevant industry/task design; they do not replace its evidence, locale or integration requirements. Read [spatial-composition.md](modules/spatial-composition.md) first. A 3D request does not imply a central object; compose lines, geometry, planes, text and negative space across different section rhythms.
 
-| Recipe | Implemented starter | Application |
+| Recipe | Proposed scene | Application |
 | --- | --- | --- |
 | [Spatial Weave](recipes/spatial-weave.md) | Continuous paths, ruled geometry, depth planes and varied text composition | Whole-page spatial art direction without a central object |
 | [Spatial Passage](recipes/spatial-passage.md) | Three portal chapters and scroll-driven camera | Brand journeys, culture, destinations and exhibitions |
 | [Object Study](recipes/object-study.md) | Product angles with optional bounded embedded GLB | Actual object understanding and product evaluation |
 | [Assembly Explainer](recipes/assembly-explainer.md) | Reversible separation of five procedural layers | Process/material explanation; real assemblies require authored named parts |
 
-The [implementation module](modules/immersive-3d.md) links to actual JS, CSS and a complete local HTML demonstration, camera/state contracts, asset budgets and host integration instructions. Read only the relevant technical resources. Arbitrary models, shaders, decoders and production hosting are not automatically verified by using the starter.
+The [implementation module](modules/immersive-3d.md) defines camera/state contracts, asset budgets and host integration requirements. This package contains no executable 3D assets; implement and verify scenes in the target website project.
 
 These are defaults, not industry restrictions. Finance, legal, science and other profiles can combine with a relevant need and style without a dedicated recipe. Do not force a medical, commerce or donation workflow onto an unrelated task merely because its layout is attractive.
 

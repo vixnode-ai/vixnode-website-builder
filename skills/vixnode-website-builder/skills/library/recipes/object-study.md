@@ -21,7 +21,7 @@ Use when actual form/material/part orientation helps a visitor evaluate an objec
 - Variant: `product`. Procedural default is an explicitly illustrative torus-knot study, not a customer product model.
 - Three views: overview [0,0.4,8], detail [6,2.5,6], alternate angle [-3,1.5,6]; all target [1.5,0,0] at progress 0/0.5/1.
 - Object group rotation Y maps to 0..0.7*pi over progress; no autonomous spin. Direct chapter buttons/links choose meaningful views using the same progress contract.
-- Optional actual embedded GLB uses the supplied bounded loader, matching r180 GLTFLoader and an approved real asset URL. Normalize bounds to a 3.2-unit display envelope; preserve real claims separately from display scale.
+- Optional actual embedded GLB requires a bounded loader implemented in the target project, matching r180 GLTFLoader and an approved real asset URL. Normalize bounds to a 3.2-unit display envelope; preserve real claims separately from display scale.
 - Standard material/lights use the base module for the procedural illustration. A supplied model retains authored materials; inspect actual textures and lighting instead of promising material fidelity.
 
 ## Editorial Structure
@@ -34,7 +34,7 @@ Use the technical-editorial module's asymmetric 5:7 composition, 1200px containe
 
 ## Color Direction
 
-For a light object viewer start from Style-8 actual colors: background `#FFFFFF`, text/primary/focus `#2F4F4F`, secondary `#B0C4DE`, accent/border `#696969`; add surface `#F5F7FA`, muted `#555555`, on-primary `#FFFFFF` as named neutral additions. Background/reading 60%, surface 25%, structure 10%, accent 5%. Override the starter's dark CSS and scene background together, then verify actual text and object silhouette contrast. The standalone demo deliberately retains its dark study theme; it is not a preview of this light recipe without adaptation.
+For a light object viewer start from Style-8 actual colors: background `#FFFFFF`, text/primary/focus `#2F4F4F`, secondary `#B0C4DE`, accent/border `#696969`; add surface `#F5F7FA`, muted `#555555`, on-primary `#FFFFFF` as named neutral additions. Background/reading 60%, surface 25%, structure 10%, accent 5%. Coordinate the page styling and scene background, then verify actual text and object silhouette contrast. No rendered preview of this recipe is bundled.
 
 ## Inputs and Integrations
 
@@ -46,4 +46,4 @@ Inherit loading/ready/static/fallback/destroyed states and demand rendering. Com
 
 ## Acceptance
 
-Verify default procedural `scene=product` first, then the actual model's URL, byte/triangle/texture limits, centering/scale, all view poses, focus/keyboard controls and static fallback. Confirm GLB failure/abort and disposal, CSP/CORS at the real origin, real locale headline breaks and the exact main action. The shared starter checks do not certify the customer's GLB or this light-theme override; record those as `not-run` until inspected.
+After implementing the proposed `product` scene, verify the illustrative geometry first, then the actual model's URL, byte/triangle/texture limits, centering/scale, all view poses, focus/keyboard controls and static fallback. Confirm GLB failure/abort and disposal, CSP/CORS at the real origin, real locale headline breaks and the exact main action. Specification review does not certify the customer's GLB or this light-theme override; record those as `not-run` until inspected.
