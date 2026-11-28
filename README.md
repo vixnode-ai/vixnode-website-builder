@@ -27,12 +27,45 @@ The Skill includes 36 resources. Begin at its [SKILL.md](skills/vixnode-website-
 
 ## Installation
 
-1. Install this repository with a supported Claude plugin installation flow.
-2. The existing `.claude-plugin/plugin.json` and `.mcp.json` configure the plugin and its remote HTTP MCP connection.
-3. When the client requests authorization, sign in to VIXNODE and grant the access needed for the task.
-4. Ask for a website plan or edit, review the preview and follow the required confirmation flow.
+### Load the Claude Code plugin from GitHub
 
-The remote MCP server is hosted by VIXNODE; this repository does not bundle or run its backend. Available tools and OAuth behavior depend on the connected server and client. A plugin package update does not deploy backend changes, approve held tools or require the MCP server version to match the plugin version.
+1. Install Claude Code and sign in.
+2. Clone this repository and load its plugin for the current Claude Code session.
+
+```sh
+git clone https://github.com/vixnode-ai/vixnode-website-builder.git
+claude --plugin-dir ./vixnode-website-builder
+```
+
+3. The included `.claude-plugin/plugin.json` and `.mcp.json` identify the plugin and its remote MCP server. Sign in to VIXNODE when prompted and review the requested permissions.
+4. Ask Claude to identify the connected VIXNODE account and list your projects before choosing a site.
+
+For other supported installation paths, see [Claude Code plugin documentation](https://code.claude.com/docs/en/plugins/create).
+
+### Connect directly to remote MCP
+
+1. In Claude, open **Customize → Connectors**, then choose **Add custom connector**. In other clients, use the equivalent remote MCP connection settings.
+2. Name the connection **VIXNODE** and enter `https://www.vixnode.com/mcp`.
+3. Connect and authorize the VIXNODE account you want to use. If your organization manages connectors, ask its administrator to enable the connection.
+
+A direct connection makes the remote tools available according to the client and your permissions. Install the GitHub plugin to load the bundled Skill and design references. For connection steps and supported options, see the [Claude connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) and the [VIXNODE MCP setup guide](https://www.vixnode.com/docs/vixnode_mcp).
+
+The MCP server runs on VIXNODE. Available tools, authorization, and interactive cards depend on the connected client and server. This repository supplies the Claude plugin and its configuration.
+
+## Tool Overview
+
+| Task | Representative tools | What you can do |
+| --- | --- | --- |
+| Account and projects | `get_account_info`, `get_website_projects` | Verify the active account and find a project |
+| Page creation and editing | `create_project_page_preview`, `modify_project_page_preview` | Review new pages or changes to existing pages before confirming |
+| Drafts and publication | `publish_project_page`, `get_published_page_html` | Publish a confirmed page and check its public version |
+| Images, videos, and files | `get-photo-gallery`, `get-video-library`, `get-file-library` | Browse project media and locate files; the catalog also lists upload tools |
+| SEO, domains, and versions | `get_project_page_seo_setting`, `validate_project_domain`, `get_project_page_html_history` | Inspect SEO, validate domain settings, and review saved versions |
+| Documentation and design references | `get_docs`, `get_reference_themes` | Find product guidance and live theme palettes |
+| Multi-page website wizard | `preview_website_build`, `get_website_build` | Review a site plan and follow an existing batch |
+| Project API data sources | `get_api_connections`, `test_api_connection_get` | Inspect project API definitions and test an authorized GET request |
+
+See the [complete VIXNODE MCP tool catalog](https://www.vixnode.com/docs/vixnode_mcp) for the available tools and their purposes. Use the schemas exposed by your connected client for inputs and confirmation requirements.
 
 ## Multi-page Website Wizard
 
@@ -41,6 +74,27 @@ Use the wizard to review a site plan and create drafts for several pages in one 
 Attach reference files to the individual pages that need them, such as images, documents, or spreadsheets. In the default external generation mode, the connected AI model reads each page's saved references and generates the drafts without using VIXNODE generation credits. Choose platform AI generation explicitly to use VIXNODE generation credits.
 
 Track the same build in the widget and the VIXNODE project. If the conversation is interrupted, reopen the original build and continue the remaining work using the saved page attachments. When the connected client does not offer the wizard tools, use the VIXNODE platform wizard or the individual page preview workflow.
+
+### Quick start
+
+1. Open an existing VIXNODE project and ask for a main layout plus Home, Classes, and Recipes pages using the multi-page wizard.
+2. Review the plan in the preview card. Attach the course PDF to **Classes** and the spreadsheet to **Recipes**.
+3. Check the URLs and publishing selections. To keep every page as a draft, clear all publishing selections before confirming.
+4. Open the progress tree in the card or the VIXNODE project. Check which drafts are ready and whether any selected pages have been published.
+5. If you leave the conversation, ask for the existing build in the same project and resume the unfinished pages using its saved attachments.
+
+See the [interactive wizard walkthrough](https://news.vixnode.com/vixnode-guides/multi-page-website-wizard) and the [platform wizard guide](https://www.vixnode.com/docs/create_multi_page_website).
+
+## Compatibility and Troubleshooting
+
+| If you see this | What to check |
+| --- | --- |
+| The wizard or its interactive card is missing | Check whether the client exposes the multi-page tools and supports their interactive cards. Use the VIXNODE platform wizard or individual page previews when the card is unavailable. |
+| The project is missing | Confirm the connected VIXNODE account and look for the project again. If needed, reconnect with the account that has access. |
+| An attachment cannot be read | Check that it is attached to the correct page and that the client accepts the file. Provide a readable replacement if the tool reports an error. |
+| A build is still running or the chat was interrupted | Open the existing build in the project or ask the model to reopen it. Check its progress before retrying an item or starting a new build. |
+| You want drafts only | Clear the publishing selections on the review card before confirming. Ask to verify draft and publication status after the build. |
+| A tool is missing or an action is blocked | Review the live tool list, permissions, and client approval prompt. If needed, reconnect and retry from the existing preview or task. |
 
 ## Project API Data Sources
 
