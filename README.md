@@ -6,6 +6,7 @@ Version **3.5.1**. Plan, design, preview and publish VIXNODE websites from a pla
 
 - Build single-page sites or plan multi-page sites with a Main Layout and optional Child Layout.
 - Prepare previews and follow the confirmation workflow before page mutations and publication.
+- Use the multi-page website wizard to create drafts in one build, attach references per page, and resume an interrupted build.
 - Preserve existing layouts, bindings, placeholder identifiers and unrelated page content when editing.
 - Compose website directions from industry, user-need, visual-style, experience and locale modules.
 - Start from 14 reusable recipes and a bundled snapshot of 62 platform palettes.
@@ -33,6 +34,14 @@ The Skill includes 36 resources. Begin at its [SKILL.md](skills/vixnode-website-
 
 The remote MCP server is hosted by VIXNODE; this repository does not bundle or run its backend. Available tools and OAuth behavior depend on the connected server and client. A plugin package update does not deploy backend changes, approve held tools or require the MCP server version to match the plugin version.
 
+## Multi-page Website Wizard
+
+Use the wizard to review a site plan and create drafts for several pages in one build. Review the main layout, optional child layouts, page URLs, and navigation in the widget. Choose which pages to publish when their drafts are ready, or clear all selections to keep every page as a draft.
+
+Attach reference files to the individual pages that need them, such as images, documents, or spreadsheets. In the default external generation mode, the connected AI model reads each page's saved references and generates the drafts without using VIXNODE generation credits. Choose platform AI generation explicitly to use VIXNODE generation credits.
+
+Track the same build in the widget and the VIXNODE project. If the conversation is interrupted, reopen the original build and continue the remaining work using the saved page attachments. When the connected client does not offer the wizard tools, use the VIXNODE platform wizard or the individual page preview workflow.
+
 ## Project API Data Sources
 
 API connections are resources of a single project and use the same project `dataset.json` structure as the VIXNODE editor.
@@ -54,6 +63,8 @@ The `usageMode` values `binding` and `flexible` are intended-use labels only. Th
 
 - "Build a landing page for my coffee roastery using warm colors and Traditional Chinese headings."
 - "Plan five pages for my law firm with a shared header and footer."
+- "Use the multi-page wizard for my bread workshop. Let me attach a course PDF to the Classes page and a spreadsheet to Recipes. After I confirm, create drafts only."
+- "Reopen my bread workshop build and continue the remaining pages using the saved attachments."
 - "Design an immersive portfolio using continuous lines, geometry and coordinated scrolling."
 - "Update my pricing page and show a preview first."
 - "Test this project's GET API, show its fields, and let me confirm Display Names before saving."
