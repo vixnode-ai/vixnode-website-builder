@@ -29,18 +29,10 @@ The Skill includes 36 resources. Begin at its [SKILL.md](skills/vixnode-website-
 
 ### Load the Claude Code plugin from GitHub
 
-1. Install Claude Code and sign in.
-2. Clone this repository and load its plugin for the current Claude Code session.
-
-```sh
-git clone https://github.com/vixnode-ai/vixnode-website-builder.git
-claude --plugin-dir ./vixnode-website-builder
-```
-
+1. Follow the [official Claude Code installation guide](https://code.claude.com/docs/en/overview#get-started) and sign in.
+2. Follow the [official guide to loading a local plugin](https://code.claude.com/docs/en/plugins/create) using the Vixnode Website Builder repository as the plugin source.
 3. The included `.claude-plugin/plugin.json` and `.mcp.json` identify the plugin and its remote MCP server. Sign in to VIXNODE when prompted and review the requested permissions.
 4. Ask Claude to identify the connected VIXNODE account and list your projects before choosing a site.
-
-For other supported installation paths, see [Claude Code plugin documentation](https://code.claude.com/docs/en/plugins/create).
 
 ### Connect directly to remote MCP
 
