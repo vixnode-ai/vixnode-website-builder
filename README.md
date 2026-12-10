@@ -1,6 +1,6 @@
 # VIXNODE Website Builder
 
-Version **3.5.1**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
+Version **3.5.2**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
 
 ## Capabilities
 
@@ -13,6 +13,7 @@ Version **3.5.1**. Plan, design, preview and publish VIXNODE websites from a pla
 - Coordinate typography, complete heading phrases, spacing and line height for Traditional Chinese, Japanese, Korean and English.
 - Design immersive compositions using lines, geometry, layers, negative space and coordinated page motion, with specifications for optional 3D objects and WebGL implementation in the target project.
 - Test and configure API data sources belonging to one VIXNODE project, review actual JSON and field structure, and confirm readable field Display Names before saving.
+- Update page-level SEO metadata and verify sharing images in the published HTML.
 
 ## Components
 

@@ -103,6 +103,23 @@ Use `modify_project_page` only after the same separate, explicit no-preview conf
 
 For design work, derive the visual system from the site's content, audience, brand, and purpose before generating HTML. Keep the visual language consistent across a multi-page site without making every page structurally identical. If the brand direction is materially ambiguous, ask only for the missing choices that would change the result; otherwise make a reasoned proposal and expose it for review.
 
+## SEO Meta and Social Images
+
+- Read `get_project_page_seo_setting` before editing. Use the connected tool's current schema. `seo_tags` supports `title`, `description`, and up to 50 `meta` entries. Each entry has string `content` and exactly one of `name` or `property`. Put `robots` and `twitter:image` under `name`, and `og:image` under `property`. Canonical is a `<link rel="canonical">` and has no field in this SEO tool.
+- Sending `seo_tags.meta` replaces the page's entire saved array. Merge the requested additions, updates, or removals into the page's own array and submit the full result. Match keys by `name` or `property` and its value, ignoring case. Leave inherited entries in their layouts. Omit `meta` to preserve the array. Use `meta: []` only to clear all page-specific entries, which lets inherited values take effect. Omit untouched `title`, `description`, and `seo_data`. Empty title or description values can change the generated SEO defaults.
+- **One page (`page`).** A custom `property: "og:image"` in the page's SEO settings takes priority over every `data-meta="true"` image on that page. With no custom value, marked images in the page's own HTML take priority over an `og:image` already in its HTML. With neither, the existing HTML value is kept if present. This page type has no layout to inherit from.
+- **Layout content page (`layoutPage`).** The page's own custom `property: "og:image"` takes priority over its marked images and the layout's share image. With no page-specific custom value, `data-meta="true"` images in the content page's own HTML override inherited images. Only when the content page has neither a custom value nor a marked image with a nonempty `src` does it inherit the closest layout's configured `og:image`, falling back to the shared HTML default or marked layout images. Set a page-specific value on the content page to keep the shared default available to siblings.
+- To use an existing page image as the share image, set `data-meta="true"` on its `<img>` through the normal page HTML workflow. Mark one image when the requested result is a single `og:image`; multiple marked images can produce multiple tags.
+- For `og:image` and `og:image:secure_url` from the VIXNODE project gallery, use the original absolute resource URL returned by the tool (`https://www.vixnode.com/API/GetImage/{resourceDirectory}/{fileName}`). The publisher copies the asset and emits its public URL. Feeding the already-published `/images/...` URL back into these fields can produce `/images/images/...` when treated as an external image.
+- Set `name: "twitter:image"` to a publicly reachable absolute image URL. The publisher currently excludes this field from its image rewrite. To share the same asset as Open Graph, use the verified final public URL. If it is not known yet, obtain it from the published `og:image` before proposing the Twitter field.
+
+Show the exact proposed SEO changes and publication impact for user confirmation, then call `modify_project_page_seo_setting`. That tool saves and publishes. After publication completes, verify both views:
+
+1. Read `get_project_page_seo_setting` to confirm the saved fields and that unrelated Meta and JSON-LD were preserved.
+2. Read `get_published_page_html` and inspect `<head>` for the expected values and tag count. Check that share image URLs resolve to the intended public paths without doubled segments. For a layout override, compare an affected sibling if isolation is part of the request. Compare the published JSON-LD with the baseline when preservation is part of the check.
+
+Report the saved and published checks separately. `success` or `published` alone does not verify HTML output. If verifying social preview behavior, check image HTTP access and the platform preview separately.
+
 ## Publish and Other Mutations
 
 - Use `publish_project_page` only when the user requests publishing a saved page or when publication is separately confirmed outside a preview workflow.
