@@ -8,27 +8,15 @@ Define semantic HTML chapters with unique IDs, headings, actual localized copy, 
 
 ## Configuration
 
-```js
-const controller = mountImmersive(root, {
-  variant: 'journey', // weave (default) | journey | product | exploded
-  loadEngine: () => import('three'), // Resolve through an actual bundle/import map.
-  autoStart: true, // Compact screens and reduced motion still override this.
-  timeoutMs: 8000,
-  colors: { background: '#090E18', accent: '#D5AF72' },
-  labels: {
-    enable: 'Enable 3D', text: 'View text version',
-    ready: '3D view available', loading: 'Loading 3D view',
-    fallback: 'Text view available', reduced: 'Reduced-motion text view'
-  },
-  cameraKeys: [
-    { at: 0, position: [0, 0, 8], target: [1.5, 0, 0] },
-    { at: 0.5, position: [0.8, 0.3, 0], target: [1.5, 0, -8] },
-    { at: 1, position: [-0.5, 0.2, -8], target: [1.5, 0, -16] }
-  ]
-});
-// In the real host's unmount callback:
-controller.destroy();
-```
+For a journey scene, start with a deep blue background and warm gold accent if they suit the site palette. Use the target project's supported scene engine, with an eight-second loading timeout. The scene may start automatically on wider screens when reduced motion is off. Provide localized labels for enabling 3D, viewing the text version, loading, readiness, fallback and reduced-motion mode. Release the scene and its resources when the page or component unmounts.
+
+A sample journey uses three camera stops:
+
+| Progress | Position | Target |
+| --- | --- | --- |
+| 0 | (0, 0, 8) | (1.5, 0, 0) |
+| 0.5 | (0.8, 0.3, 0) | (1.5, 0, -8) |
+| 1 | (-0.5, 0.2, -8) | (1.5, 0, -16) |
 
 Keys cover 0 through 1 with strictly increasing finite `at` values and finite 3D vectors. Position and target cannot coincide. The implementation must validate endpoints; an author must also inspect the path between keys for target crossings, clipping and excessive camera travel. Units are scene units, unrelated to physical measurements unless authored that way.
 

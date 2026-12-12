@@ -1,6 +1,6 @@
 # VIXNODE Website Builder
 
-Version **3.5.3**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
+Version **3.5.4**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
 
 ## Capabilities
 
@@ -20,30 +20,15 @@ Version **3.5.3**. Plan, design, preview and publish VIXNODE websites from a pla
 | Component | Purpose |
 | --- | --- |
 | Skill `vixnode-website-builder` | Website workflow and progressively loaded design resources |
-| MCP server `vixnode-mcp-server` | Remote VIXNODE tools at `https://www.vixnode.com/mcp` |
+| MCP server `vixnode-mcp-server` | Remote tools for authorized VIXNODE projects |
 | `skills/vixnode-website-builder/skills/library/` | Shared modules, composition guidance, 14 recipes and immersive implementation specifications |
 | `skills/vixnode-website-builder/skills/themes.json` | Bundled palette snapshot; request live palettes when needed |
 
 The Skill includes 36 bundled resources. Begin at [SKILL.md](skills/vixnode-website-builder/SKILL.md) and read the relevant references from the installed package. The bundled workflow guidance does not require a server connection.
 
-## Installation
+## VIXNODE connection
 
-### Load the Claude Code plugin from GitHub
-
-1. Follow the [official Claude Code installation guide](https://code.claude.com/docs/en/overview#get-started) and sign in.
-2. Follow the [official guide to loading a local plugin](https://code.claude.com/docs/en/plugins/create) using the Vixnode Website Builder repository as the plugin source.
-3. The included `.claude-plugin/plugin.json` and `.mcp.json` identify the plugin and its remote MCP server. Sign in to VIXNODE when prompted and review the requested permissions.
-4. Ask Claude to identify the connected VIXNODE account and list your projects before choosing a site.
-
-### Connect directly to remote MCP
-
-1. In Claude, open **Customize → Connectors**, then choose **Add custom connector**. In other clients, use the equivalent remote MCP connection settings.
-2. Name the connection **VIXNODE** and enter `https://www.vixnode.com/mcp`.
-3. Connect and authorize the VIXNODE account you want to use. If your organization manages connectors, ask its administrator to enable the connection.
-
-A direct connection makes the remote tools available according to the client and your permissions. Install the GitHub plugin to load the bundled Skill and design references. For connection steps and supported options, see the [Claude connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) and the [VIXNODE MCP setup guide](https://www.vixnode.com/docs/vixnode_mcp).
-
-VIXNODE hosts the MCP server. The authenticated connection is needed for operations on saved VIXNODE projects, such as reading pages, saving drafts, and publishing. Users can plan sites from the bundled Skill without connecting. Review the [VIXNODE Privacy Policy](https://www.vixnode.com/Privacy) for the service's data practices.
+VIXNODE hosts the MCP server and uses OAuth to grant access to projects you authorize. The bundled Skill supports planning before you connect. See the [VIXNODE connection guide](https://www.vixnode.com/docs/vixnode_mcp) and the [VIXNODE Privacy Policy](https://www.vixnode.com/Privacy).
 
 ## Tool Overview
 

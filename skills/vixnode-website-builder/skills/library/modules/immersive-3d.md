@@ -32,7 +32,7 @@ Do not add fake transaction flows or assume external asset permissions. All esse
 
 `static -> loading -> ready -> static | fallback -> loading` on an explicit retry. Reduced-motion preference prevents engine loading and selects static content. Compact screens start static and may opt into low-tier 3D. A context-loss event, failed render, engine/model failure or loading timeout releases resources and restores the poster/text version.
 
-The implementation must ensure mounting the same root destroys the previous instance. Its teardown operation must cancel scheduled frames, abort fetches, remove listeners/observers, dispose geometries/materials/textures/bitmaps/skeletons and renderer, and remove its canvas. Late asset results are discarded and disposed. Call destroy from the actual page/component unmount hook.
+The implementation must ensure mounting the same root destroys the previous instance. Its teardown operation must cancel scheduled frames, abort fetches, remove listeners/observers, dispose geometries/materials/textures/bitmaps/skeletons and renderer, and remove its canvas. Late asset results are discarded and disposed. Release these resources when the page or component unmounts.
 
 Require demand-driven rendering: scroll or resize schedules work until camera interpolation settles. Hidden documents and offscreen roots pause frames; there is no permanent idle particle loop. The procedural particles are static geometry. New ambient motion must have its own opt-out, visibility pause and measured budget.
 
@@ -41,9 +41,3 @@ Require demand-driven rendering: scroll or resize schedules work until camera in
 Each generated site records engine/source, device sizes, selected tier, asset weights, actual draw calls/triangles, state tests and screenshot evidence. Where useful, implement `data-scene-state`, `data-scene-reason`, `data-scene-active-chapter`, `data-scene-frames`, `data-scene-draw-calls` and `data-scene-triangles` as diagnostic attributes for local QA. Do not display raw diagnostics in a production marketing flow.
 
 Specification review does not certify every browser, mobile GPU, remote preview sandbox or arbitrary model. Record actual observed coverage and mark unperformed checks `not-run`.
-
-## Primary API Sources
-
-- [Pinned r180 WebGLRenderer source](https://github.com/mrdoob/three.js/blob/r180/src/renderers/WebGLRenderer.js)
-- [Pinned r180 GLTFLoader source](https://github.com/mrdoob/three.js/blob/r180/examples/jsm/loaders/GLTFLoader.js)
-- [Pinned resource disposal guide](https://github.com/mrdoob/three.js/blob/r180/manual/en/how-to-dispose-of-objects.html)
