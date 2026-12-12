@@ -9,7 +9,7 @@ Version: 1.0. These are implementation-oriented design specifications, not rende
 3. Inspect current [theme data](../themes.json) and the [color rules](../color-system.md) when resolving colors.
 4. Read the requested locale profiles, then fill [the output template](../template.md). Apply the parent's page-creation rules only when building a website.
 
-All links resolve relative to the resource URI. For example, this index is `skill://vixnode/vixnode-website-builder/skills/library/index.md`. A filesystem path is not required when the host supports resource reads.
+Resolve links relative to this file within the installed plugin bundle.
 
 ## Shared Modules
 

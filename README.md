@@ -1,6 +1,6 @@
 # VIXNODE Website Builder
 
-Version **3.5.2**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
+Version **3.5.3**. Plan, design, preview and publish VIXNODE websites from a plain-language brief.
 
 ## Capabilities
 
@@ -24,7 +24,7 @@ Version **3.5.2**. Plan, design, preview and publish VIXNODE websites from a pla
 | `skills/vixnode-website-builder/skills/library/` | Shared modules, composition guidance, 14 recipes and immersive implementation specifications |
 | `skills/vixnode-website-builder/skills/themes.json` | Bundled palette snapshot; request live palettes when needed |
 
-The Skill includes 36 resources. Begin at its [SKILL.md](skills/vixnode-website-builder/SKILL.md), then load only the references relevant to the task. File paths and MCP resource URIs are not public asset URLs for generated webpages.
+The Skill includes 36 bundled resources. Begin at [SKILL.md](skills/vixnode-website-builder/SKILL.md) and read the relevant references from the installed package. The bundled workflow guidance does not require a server connection.
 
 ## Installation
 
@@ -43,7 +43,7 @@ The Skill includes 36 resources. Begin at its [SKILL.md](skills/vixnode-website-
 
 A direct connection makes the remote tools available according to the client and your permissions. Install the GitHub plugin to load the bundled Skill and design references. For connection steps and supported options, see the [Claude connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) and the [VIXNODE MCP setup guide](https://www.vixnode.com/docs/vixnode_mcp).
 
-The MCP server runs on VIXNODE. Available tools, authorization, and interactive cards depend on the connected client and server. This repository supplies the Claude plugin and its configuration.
+VIXNODE hosts the MCP server. The authenticated connection is needed for operations on saved VIXNODE projects, such as reading pages, saving drafts, and publishing. Users can plan sites from the bundled Skill without connecting. Review the [VIXNODE Privacy Policy](https://www.vixnode.com/Privacy) for the service's data practices.
 
 ## Tool Overview
 

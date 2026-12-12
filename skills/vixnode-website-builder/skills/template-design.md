@@ -38,7 +38,7 @@ For immersive work, read [spatial composition](library/modules/spatial-compositi
 
 ### 3. Resolve colors from actual data
 
-Read [themes.json](themes.json) through the Skill resource provider; the server serves the application's current theme file. In a local VueNode checkout, read `VueNode/wwwroot/json/themes.json` relative to the repository root. State which source was used; never assume a hardcoded machine path is available.
+Read the bundled [themes.json](themes.json) palette snapshot and state which source was used.
 
 Read current IDs, HEX values and metadata before referencing a theme. Select a base palette, map semantic roles and define visual area ratios. Do not infer roles from array order or mix every candidate palette together. See the color reference for provenance, incomplete examples and the separate 17-category taxonomy.
 
@@ -60,4 +60,4 @@ If a rendered site is within scope and a preview is available, inspect represent
 
 Honor the requested delivery format, including reply-only or no-write requests. Otherwise save to the user-specified destination or an appropriate project documentation folder. Report the file or delivered content, concrete design decisions and remaining missing inputs briefly. Pass the integrated MD and its sources to the builder; keep IDs and process notes out of visible website content.
 
-This is supporting guidance within vixnode-website-builder, not a separately installed Skill. Read linked resources through the current skill resource provider when filesystem access is unavailable. Planning-only requests stop at the Markdown deliverable; building requests continue under the parent Skill and its actual tool contracts.
+Load supporting references from the bundled plugin. Planning-only requests end with the Markdown deliverable. Building requests continue under the parent Skill and the connected tools' contracts.

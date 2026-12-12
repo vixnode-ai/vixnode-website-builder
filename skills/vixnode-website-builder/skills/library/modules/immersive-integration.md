@@ -2,7 +2,7 @@
 
 ## Deliverable and Scope
 
-This Skill supplies Markdown technical recipes, without executable scene assets. Reading a `skill://` resource does not host it at an HTTP URL. Never put `skill://...` into a browser `<script src>`, stylesheet link or model URL and expect it to execute.
+This bundled reference describes implementation requirements. Use public HTTP(S) asset URLs for scripts, stylesheets, and models placed in generated webpages.
 
 Use the requested delivery mechanism:
 

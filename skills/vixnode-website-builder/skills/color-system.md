@@ -2,7 +2,7 @@
 
 ## Source selection and provenance
 
-Read [themes.json](themes.json) through the same skill resource provider as this document. Its resource URI is `skill://vixnode/vixnode-website-builder/skills/themes.json`; the server reads the current `wwwroot/json/themes.json` directly, without maintaining a separate palette snapshot. In a local VueNode checkout, read `VueNode/wwwroot/json/themes.json` relative to the repository root. Record the source and read date in the output.
+Read the package's [themes.json](themes.json) snapshot. Record the source and read date in the output.
 
 At integration, the catalog has 23 Style, 20 Industry and 19 Festival entries. Read current data rather than hardcoding counts. Each entry has id, name, description, category, types and colors. `types` provides recommendation hints, not restrictions. Array order does not define UI roles.
 
